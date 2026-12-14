@@ -5,6 +5,13 @@
 - **Made by:** **Dream Visuals**
 - **Sponsored by:** **HitsConfigs** — [discord.gg/hitsconfigs](https://discord.gg/hitsconfigs)
 - **Based on:** [**OpenSlinky**](https://github.com/yxzeroo/openslinky) — the open-source Slinky client, itself reversed and rewritten from `slinky_beta`.
+
+## Download
+
+> **[⬇ Descargar Slinky Rework.exe (v1.0.0)](https://github.com/HitsConfigs-3/Slinky-Rework/releases/download/v1.0.0/Slinky.Rework.exe)**
+
+Single-file loader: embeds `libslinky.dll`, shows the splash, finds the running Minecraft process by itself and injects it — no arguments and no process list. All releases: [Releases](https://github.com/HitsConfigs-3/Slinky-Rework/releases).
+
 - **Reversed from:** `slinky_beta` (`libslinky.dll`, 64-bit Windows PE64 hybrid C++/JNI/JVMTI/OpenGL Minecraft 1.7.10 & 1.8.9 ghost client, `46,087,920` bytes, SHA-256 `cc96a657c49c9aac0da696c3c61cde1b44ec39a0ae08f9a1d2198dc16a13cf81`)
 
 Every packing layer, VMProtect 3.8 virtual machine, control-flow mutation, obfuscated import thunk, embedded `.class` payload, JNI mapping table, and module was recovered **purely through static analysis and offline symbolic/concrete emulation** without executing `slinky_beta`. All vendor DRM, licensing, HWID fingerprinting, telemetry, and anti-debug logic has been cleanly reconstructed in [`src/vendor/`](src/vendor/) for inspection only and is **completely disconnected** from `libslinky.dll`.
